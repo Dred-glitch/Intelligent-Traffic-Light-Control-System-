@@ -1,0 +1,7 @@
+{
+  "name": "SmartFlow AI: Intelligent Traffic Control",
+  "description": "A sophisticated four-way traffic light control simulation using AI-driven vehicle detection and dynamic timing optimization powered by Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
